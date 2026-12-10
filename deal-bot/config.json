@@ -1,0 +1,34 @@
+{
+  "feeds": [
+    { "name": "Slickdeals Frontpage", "url": "https://slickdeals.net/newsearch.php?mode=frontpage&searcharea=deals&searchin=first&rss=1" },
+    { "name": "Slickdeals Popular", "url": "https://slickdeals.net/newsearch.php?mode=popdeals&searcharea=deals&searchin=first&rss=1" }
+  ],
+
+  "include_keywords": [],
+  "exclude_keywords": ["refurbished", "renewed", "used", "open box", "subscription", "gift card", "coupon", "credit"],
+
+  "rules": {
+    "min_profit": 20,
+    "min_roi_pct": 25,
+    "max_buy_price": 600
+  },
+
+  "fees": {
+    "marketplace_pct": 13.25,
+    "marketplace_fixed": 0.40,
+    "shipping": 8.00,
+    "sales_tax_pct": 7.0
+  },
+
+  "ebay": {
+    "client_id": "",
+    "client_secret": "",
+    "haircut_pct": 10,
+    "min_results": 5
+  },
+
+  "discord_webhook": "",
+  "price_list": "prices.csv",
+  "database": "deals.db",
+  "check_every_minutes": 10
+}
